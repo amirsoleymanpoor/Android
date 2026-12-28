@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/bg" android:layout_width="match_parent" android:layout_height="match_parent" android:textDirection="rtl" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="18.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+                <ImageView android:id="@id/btnBack" android:background="@drawable/bg_card_sm" android:padding="8.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_back" android:tint="@color/ink" android:contentDescription="بازگشت" android:layout_marginEnd="12.0dp" />
+                <TextView android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="ثبت غذا" android:layout_weight="1.0" style="@style/T.Title" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/modeAi" android:background="@drawable/bg_mode_on" android:paddingTop="11.0dp" android:paddingBottom="11.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="4.0dp">
+                    <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_sparkle" android:tint="@color/brand" />
+                    <TextView android:textSize="10.5sp" android:textColor="@color/brand" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="عکس + هوش مصنوعی" android:fontFamily="@font/vazirmatn_bold" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/modeSearch" android:background="@drawable/bg_card" android:paddingTop="11.0dp" android:paddingBottom="11.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp">
+                    <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_search" android:tint="@color/mutedSoft" />
+                    <TextView android:textSize="10.5sp" android:textColor="@color/mutedSoft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="جستجو" android:fontFamily="@font/vazirmatn_bold" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/modeManual" android:background="@drawable/bg_card" android:paddingTop="11.0dp" android:paddingBottom="11.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="4.0dp">
+                    <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_plus" android:tint="@color/mutedSoft" />
+                    <TextView android:textSize="10.5sp" android:textColor="@color/mutedSoft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="ورود دستی" android:fontFamily="@font/vazirmatn_bold" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/panelAi" android:paddingTop="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/dropzone" android:background="@drawable/bg_drop" android:paddingTop="34.0dp" android:paddingBottom="34.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:background="@drawable/circle_coral_bg" android:padding="13.0dp" android:layout_width="52.0dp" android:layout_height="52.0dp" android:src="@drawable/ic_camera" android:tint="@color/brand" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/ink" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:text="عکس غذا رو اینجا بذار" android:fontFamily="@font/vazirmatn_bold" />
+                    <TextView android:textSize="11.0sp" android:textColor="@color/muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="هوش مصنوعی غذا، مقدار و کالری رو تشخیص می‌ده" android:fontFamily="@font/vazirmatn_regular" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                    <Button android:id="@id/btnCamera" android:layout_width="0.0dp" android:layout_height="52.0dp" android:text="گرفتن عکس" android:drawablePadding="8.0dp" android:layout_weight="1.0" android:drawableStart="@drawable/ic_camera" android:layout_marginEnd="5.0dp" android:drawableTint="@color/white" style="@style/Btn.Coral" />
+                    <Button android:id="@id/btnGallery" android:layout_width="0.0dp" android:layout_height="52.0dp" android:text="گالری" android:drawablePadding="8.0dp" android:layout_weight="1.0" android:drawableStart="@drawable/ic_gallery" android:layout_marginStart="5.0dp" android:drawableTint="@color/ink" style="@style/Btn.Ghost" />
+                </LinearLayout>
+                <FrameLayout android:id="@id/preview" android:background="@drawable/bg_card_sm" android:visibility="gone" android:layout_width="match_parent" android:layout_height="230.0dp" android:layout_marginTop="16.0dp" android:clipToOutline="true">
+                    <ImageView android:id="@id/previewImg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="پیش‌نمایش عکس" />
+                    <LinearLayout android:gravity="center_vertical" android:layout_gravity="start|top" android:orientation="horizontal" android:background="@drawable/bg_tag" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:paddingStart="10.0dp" android:paddingEnd="10.0dp">
+                        <ImageView android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/ic_sparkle" android:tint="@color/white" android:layout_marginEnd="5.0dp" />
+                        <TextView android:textSize="10.5sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="آمادهٔ تحلیل" android:fontFamily="@font/vazirmatn_bold" />
+                    </LinearLayout>
+                </FrameLayout>
+                <Button android:id="@id/btnAnalyze" android:visibility="gone" android:layout_width="match_parent" android:layout_height="54.0dp" android:layout_marginTop="14.0dp" android:text="تحلیل با هوش مصنوعی" android:drawablePadding="8.0dp" android:drawableStart="@drawable/ic_sparkle" android:drawableTint="@color/white" style="@style/Btn.Dark" />
+                <LinearLayout android:orientation="horizontal" android:background="@drawable/bg_pill_coral" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                    <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_shield" android:tint="@color/brand" android:layout_marginEnd="8.0dp" />
+                    <TextView android:textSize="11.0sp" android:textColor="@color/brandDeep" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="برای دقت بالاتر، از بالا و در نور کافی عکس بگیر؛ همهٔ بخش‌های بشقاب مشخص باشه." android:layout_weight="1.0" android:lineSpacingExtra="3.0dp" android:fontFamily="@font/vazirmatn_regular" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/panelSearch" android:paddingTop="14.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_field" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="14.0dp" android:paddingEnd="14.0dp">
+                    <ImageView android:layout_width="17.0dp" android:layout_height="17.0dp" android:src="@drawable/ic_search" android:tint="@color/brand" android:layout_marginEnd="9.0dp" />
+                    <EditText android:textSize="12.5sp" android:textColor="@color/ink" android:textColorHint="@color/mutedSoft" android:id="@id/searchInput" android:background="@null" android:layout_width="0.0dp" android:layout_height="50.0dp" android:hint="جستجوی غذا… مثلاً عدسی خانگی" android:maxLines="1" android:layout_weight="1.0" android:inputType="text" android:fontFamily="@font/vazirmatn_regular" />
+                </LinearLayout>
+                <TextView android:id="@id/searchHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:text="پیشنهادها" style="@style/T.Section" />
+                <LinearLayout android:orientation="vertical" android:id="@id/searchResults" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <TextView android:textSize="12.5sp" android:textColor="@color/muted" android:gravity="center" android:id="@id/searchEmpty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:text="چیزی پیدا نشد. اسم دیگری امتحان کن." android:fontFamily="@font/vazirmatn_regular" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/panelManual" android:paddingTop="14.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+                <Button android:id="@id/btnOpenNewFood" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="ساخت غذای جدید با اطلاعات کامل" android:drawablePadding="8.0dp" android:drawableStart="@drawable/ic_basket" android:drawableTint="@color/ink" style="@style/Btn.Ghost" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="ثبت سریع" style="@style/T.Section" />
+                <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" style="@style/Card">
+                    <TextView android:textSize="11.0sp" android:textColor="@color/muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="نام غذا" android:fontFamily="@font/vazirmatn_bold" />
+                    <EditText android:textSize="13.0sp" android:textColor="@color/ink" android:textColorHint="@color/mutedSoft" android:id="@id/manName" android:background="@drawable/bg_field" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="6.0dp" android:hint="مثلاً عدسی خانگی" android:maxLines="1" android:inputType="text" android:fontFamily="@font/vazirmatn_regular" android:paddingStart="14.0dp" android:paddingEnd="14.0dp" />
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="5.0dp">
+                            <TextView android:textSize="11.0sp" android:textColor="@color/muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="کالری" android:fontFamily="@font/vazirmatn_bold" />
+                            <EditText android:textSize="13.0sp" android:textColor="@color/ink" android:textColorHint="@color/mutedSoft" android:id="@id/manKcal" android:background="@drawable/bg_field" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="6.0dp" android:hint="۲۱۰" android:maxLines="1" android:inputType="number" android:fontFamily="@font/vazirmatn_regular" android:paddingStart="14.0dp" android:paddingEnd="14.0dp" />
+                        </LinearLayout>
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="5.0dp">
+                            <TextView android:textSize="11.0sp" android:textColor="@color/muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="مقدار (گرم)" android:fontFamily="@font/vazirmatn_bold" />
+                            <EditText android:textSize="13.0sp" android:textColor="@color/ink" android:textColorHint="@color/mutedSoft" android:id="@id/manG" android:background="@drawable/bg_field" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="6.0dp" android:hint="۲۵۰" android:maxLines="1" android:inputType="number" android:fontFamily="@font/vazirmatn_regular" android:paddingStart="14.0dp" android:paddingEnd="14.0dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <Button android:id="@id/btnManualAdd" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginTop="16.0dp" android:text="افزودن به وعدهٔ همین ساعت" android:drawablePadding="8.0dp" android:drawableStart="@drawable/ic_plus" android:drawableTint="@color/white" style="@style/Btn.Coral" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/overlay" android:background="@drawable/bg_overlay" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="20.0dp" android:layout_width="230.0dp" android:layout_height="wrap_content" style="@style/Card">
+            <ImageView android:background="@drawable/circle_coral_bg" android:padding="15.0dp" android:layout_width="58.0dp" android:layout_height="58.0dp" android:src="@drawable/ic_sparkle" android:tint="@color/brand" />
+            <TextView android:textSize="30.0sp" android:textColor="@color/brand" android:id="@id/ovPct" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="۰٪" android:fontFamily="@font/vazirmatn_extrabold" />
+            <TextView android:textSize="13.5sp" android:textColor="@color/ink" android:gravity="center" android:id="@id/ovTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="دارم عکست رو تحلیل می‌کنم…" android:fontFamily="@font/vazirmatn_bold" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/muted" android:gravity="center" android:id="@id/ovText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="در حال آماده‌سازی…" android:fontFamily="@font/vazirmatn_regular" />
+            <ProgressBar android:id="@id/ovBar" android:layout_width="match_parent" android:layout_height="8.0dp" android:layout_marginTop="14.0dp" android:progress="0" android:progressTint="@color/brand" android:progressBackgroundTint="@color/line" style="?android:progressBarStyleHorizontal" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+                <TextView android:textSize="10.5sp" android:textColor="#6e5b3e" android:id="@id/ovchip1" android:background="@drawable/bg_pill_coral" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="برنج" android:fontFamily="@font/vazirmatn_bold" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" android:layout_marginEnd="5.0dp" />
+                <TextView android:textSize="10.5sp" android:textColor="#6e5b3e" android:id="@id/ovchip2" android:background="@drawable/bg_pill_coral" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="مرغ گریل" android:fontFamily="@font/vazirmatn_bold" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" android:layout_marginEnd="5.0dp" />
+                <TextView android:textSize="10.5sp" android:textColor="#6e5b3e" android:id="@id/ovchip3" android:background="@drawable/bg_pill_coral" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="سالاد" android:fontFamily="@font/vazirmatn_bold" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ovSteps" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/step1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="7.0dp">
+                    <View android:id="@id/step1dot" android:background="@drawable/dot_gray" android:layout_width="8.0dp" android:layout_height="8.0dp" android:layout_marginEnd="8.0dp" />
+                    <TextView android:textSize="11.5sp" android:textColor="@color/muted" android:id="@id/step1txt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تشخیص مواد غذایی" android:fontFamily="@font/vazirmatn_medium" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/step2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="7.0dp">
+                    <View android:id="@id/step2dot" android:background="@drawable/dot_gray" android:layout_width="8.0dp" android:layout_height="8.0dp" android:layout_marginEnd="8.0dp" />
+                    <TextView android:textSize="11.5sp" android:textColor="@color/muted" android:id="@id/step2txt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تخمین اندازهٔ هر بخش" android:fontFamily="@font/vazirmatn_medium" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/step3" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <View android:id="@id/step3dot" android:background="@drawable/dot_gray" android:layout_width="8.0dp" android:layout_height="8.0dp" android:layout_marginEnd="8.0dp" />
+                    <TextView android:textSize="11.5sp" android:textColor="@color/muted" android:id="@id/step3txt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="محاسبهٔ کالری و درشت‌مغذی‌ها" android:fontFamily="@font/vazirmatn_medium" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

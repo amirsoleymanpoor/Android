@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:textDirection="rtl" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="18.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+            <TextView android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="پروفایل مربی" android:layout_weight="1.0" style="@style/T.Title" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" style="@style/Card">
+            <ImageView android:background="@drawable/bg_card_sm" android:layout_width="88.0dp" android:layout_height="88.0dp" android:src="@drawable/brand" android:scaleType="centerCrop" android:contentDescription="آناهیتا هستم" android:clipToOutline="true" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/ink" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="آناهیتا هستم" android:fontFamily="@font/vazirmatn_extrabold" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/brand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="مربی تغذیه و تناسب اندام" android:fontFamily="@font/vazirmatn_medium" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/muted" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="همهٔ برنامه‌های این مربی برای سبک زندگی ایرانی طراحی شده؛ بدون حذف وعده و بدون محدودیت غذایی. می‌تونی سوال‌های تغذیه‌ات رو در گفتگو با مشاور هوش مصنوعی بپرسی." android:lineSpacingExtra="5.0dp" android:fontFamily="@font/vazirmatn_regular" />
+            <Button android:id="@id/btnCoachAdvisor" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginTop="18.0dp" android:text="گفتگو با مشاور هوش مصنوعی" style="@style/Btn.Coral" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="برنامه‌های این مربی" style="@style/T.Section" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/planCardLose" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" style="@style/Card">
+            <View android:background="@drawable/thumb_break" android:layout_width="54.0dp" android:layout_height="54.0dp" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="12.0dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="برنامهٔ کاهش وزن ۴ هفته‌ای" style="@style/T.Name" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="شامل ۲۸ وعدهٔ ایرانی" style="@style/T.Muted" />
+            </LinearLayout>
+            <TextView android:textSize="12.5sp" android:textColor="@color/brand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="مشاهده" android:fontFamily="@font/vazirmatn_bold" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/planCardProtein" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" style="@style/Card">
+            <View android:background="@drawable/thumb_lunch" android:layout_width="54.0dp" android:layout_height="54.0dp" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="12.0dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="برنامهٔ پروتئین بالا" style="@style/T.Name" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="مناسب عضله‌سازی" style="@style/T.Muted" />
+            </LinearLayout>
+            <TextView android:textSize="12.5sp" android:textColor="@color/brand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="مشاهده" android:fontFamily="@font/vazirmatn_bold" />
+        </LinearLayout>
+        <TextView android:textSize="11.0sp" android:textColor="@color/muted" android:gravity="center" android:id="@id/creditText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="26.0dp" android:layout_marginBottom="10.0dp" android:text="طراح و برنامه‌نویس: امیرسلیمانپور" android:fontFamily="@font/vazirmatn_medium" />
+    </LinearLayout>
+</ScrollView>

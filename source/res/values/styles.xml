@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:fontFamily">@font/vazirmatn_regular</item>
+        <item name="android:colorPrimary">@color/brand</item>
+        <item name="android:colorAccent">@color/brand</item>
+        <item name="android:statusBarColor">@color/coralBg</item>
+        <item name="android:navigationBarColor">@color/card</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Btn" />
+    <style name="Btn.Coral" parent="@style/BtnBase">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:background">@drawable/bg_btn_coral</item>
+    </style>
+    <style name="Btn.Dark" parent="@style/BtnBase">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:background">@drawable/bg_btn_dark</item>
+    </style>
+    <style name="Btn.Ghost" parent="@style/BtnBase">
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:background">@drawable/bg_btn_ghost</item>
+    </style>
+    <style name="BtnBase">
+        <item name="android:textSize">14.0sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_height">52.0dp</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:fontFamily">@font/vazirmatn_bold</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+    <style name="Card">
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:elevation">3.0dp</item>
+    </style>
+    <style name="T" />
+    <style name="T.Body" parent="@style/T">
+        <item name="android:textSize">13.0sp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:fontFamily">@font/vazirmatn_regular</item>
+    </style>
+    <style name="T.Muted" parent="@style/T">
+        <item name="android:textSize">11.5sp</item>
+        <item name="android:textColor">@color/muted</item>
+        <item name="android:fontFamily">@font/vazirmatn_regular</item>
+    </style>
+    <style name="T.Name" parent="@style/T">
+        <item name="android:textSize">13.5sp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:fontFamily">@font/vazirmatn_bold</item>
+    </style>
+    <style name="T.Section" parent="@style/T">
+        <item name="android:textSize">15.0sp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:fontFamily">@font/vazirmatn_bold</item>
+    </style>
+    <style name="T.Title" parent="@style/T">
+        <item name="android:textSize">17.0sp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:fontFamily">@font/vazirmatn_extrabold</item>
+    </style>
+</resources>

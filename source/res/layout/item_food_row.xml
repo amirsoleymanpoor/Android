@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_card" android:padding="12.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/rowThumb" android:background="@drawable/thumb_lunch" android:layout_width="42.0dp" android:layout_height="42.0dp" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="12.0dp">
+        <TextView android:id="@id/rowName" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/T.Name" />
+        <TextView android:id="@id/rowSub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" style="@style/T.Muted" />
+    </LinearLayout>
+    <TextView android:textSize="12.5sp" android:textColor="@color/brand" android:id="@id/rowKcal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/vazirmatn_bold" android:layout_marginEnd="10.0dp" />
+    <TextView android:textSize="19.0sp" android:textColor="@color/brand" android:gravity="center" android:id="@id/rowAdd" android:background="@drawable/bg_pill_coral" android:layout_width="34.0dp" android:layout_height="34.0dp" android:text="+" android:fontFamily="@font/vazirmatn_bold" />
+</LinearLayout>

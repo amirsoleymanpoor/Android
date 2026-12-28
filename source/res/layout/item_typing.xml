@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="start" android:orientation="horizontal" android:background="@drawable/bg_bubble_ai" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" android:elevation="2.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/dot_brand" android:layout_width="6.0dp" android:layout_height="6.0dp" android:layout_marginEnd="4.0dp" />
+    <View android:background="@drawable/dot_brand" android:layout_width="6.0dp" android:layout_height="6.0dp" android:layout_marginEnd="4.0dp" />
+    <View android:background="@drawable/dot_brand" android:layout_width="6.0dp" android:layout_height="6.0dp" />
+</LinearLayout>

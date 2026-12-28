@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:textDirection="rtl" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingBottom="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:text="کلاس‌های آناهیتا" style="@style/T.Title" />
+        <TextView android:textSize="11.5sp" android:textColor="@color/muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="تمرین‌های فشردهٔ بدون تجهیزات و برنامه‌های مخصوص فرم بدن" android:fontFamily="@font/vazirmatn_regular" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" style="@style/Card">
+            <FrameLayout android:background="@drawable/rail_g1" android:layout_width="52.0dp" android:layout_height="52.0dp">
+                <ImageView android:layout_gravity="center" android:layout_width="26.0dp" android:layout_height="26.0dp" android:src="@drawable/ic_sparkle" android:tint="@color/white" android:importantForAccessibility="no" />
+            </FrameLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="14.0dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="چربی‌سوزی HIIT" style="@style/T.Name" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="سوزاندن کالری در کمترین زمان" style="@style/T.Muted" />
+                <TextView android:textSize="11.0sp" android:textColor="@color/brand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="۲۵ دقیقه · بی‌تجهیزات · ضربان بالا" android:fontFamily="@font/vazirmatn_bold" />
+            </LinearLayout>
+            <TextView android:textSize="12.5sp" android:textColor="@color/brand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="شروع" android:fontFamily="@font/vazirmatn_bold" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" style="@style/Card">
+            <FrameLayout android:background="@drawable/rail_g3" android:layout_width="52.0dp" android:layout_height="52.0dp">
+                <ImageView android:layout_gravity="center" android:layout_width="26.0dp" android:layout_height="26.0dp" android:src="@drawable/ic_sparkle" android:tint="@color/white" android:importantForAccessibility="no" />
+            </FrameLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="14.0dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="مدیتیشن و تنفس" style="@style/T.Name" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="کاهش استرس، بهبود خواب" style="@style/T.Muted" />
+                <TextView android:textSize="11.0sp" android:textColor="@color/brand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="۱۲ دقیقه · آرامش و ریکاوری" android:fontFamily="@font/vazirmatn_bold" />
+            </LinearLayout>
+            <TextView android:textSize="12.5sp" android:textColor="@color/brand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="شروع" android:fontFamily="@font/vazirmatn_bold" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" style="@style/Card">
+            <FrameLayout android:background="@drawable/rail_g2" android:layout_width="52.0dp" android:layout_height="52.0dp">
+                <ImageView android:layout_gravity="center" android:layout_width="26.0dp" android:layout_height="26.0dp" android:src="@drawable/ic_sparkle" android:tint="@color/white" android:importantForAccessibility="no" />
+            </FrameLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="14.0dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="پیلاتس" style="@style/T.Name" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="قوام و تعادل بدن" style="@style/T.Muted" />
+                <TextView android:textSize="11.0sp" android:textColor="@color/brand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="۳۰ دقیقه · تمرکز و کنترل" android:fontFamily="@font/vazirmatn_bold" />
+            </LinearLayout>
+            <TextView android:textSize="12.5sp" android:textColor="@color/brand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="شروع" android:fontFamily="@font/vazirmatn_bold" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" style="@style/Card">
+            <FrameLayout android:background="@drawable/rail_g4" android:layout_width="52.0dp" android:layout_height="52.0dp">
+                <ImageView android:layout_gravity="center" android:layout_width="26.0dp" android:layout_height="26.0dp" android:src="@drawable/ic_sparkle" android:tint="@color/white" android:importantForAccessibility="no" />
+            </FrameLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="14.0dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="قدرتی و اصلاحی" style="@style/T.Name" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="عضله‌سازی و اصلاح فرم" style="@style/T.Muted" />
+                <TextView android:textSize="11.0sp" android:textColor="@color/brand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="۴۰ دقیقه · فرم بدن" android:fontFamily="@font/vazirmatn_bold" />
+            </LinearLayout>
+            <TextView android:textSize="12.5sp" android:textColor="@color/brand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="شروع" android:fontFamily="@font/vazirmatn_bold" />
+        </LinearLayout>
+        <TextView android:textSize="11.0sp" android:textColor="@color/mutedSoft" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:text="محتوای این بخش نمایشی است و به‌زودی برنامهٔ ویدیویی اختصاصی به آن اضافه می‌شود." android:fontFamily="@font/vazirmatn_regular" />
+    </LinearLayout>
+</ScrollView>

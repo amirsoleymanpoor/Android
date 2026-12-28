@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/bg" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <include android:id="@id/viewHome" layout="@layout/view_home" />
+            <include android:id="@id/viewPlan" android:visibility="gone" layout="@layout/view_plan" />
+            <include android:id="@id/viewClasses" android:visibility="gone" layout="@layout/view_classes" />
+            <include android:id="@id/viewCoach" android:visibility="gone" layout="@layout/view_coach" />
+            <include android:id="@id/viewAdvisor" android:visibility="gone" layout="@layout/view_advisor" />
+        </FrameLayout>
+        <include android:id="@id/nav" layout="@layout/view_nav" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/splash" android:background="@drawable/bg_splash" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:background="@drawable/bg_splash_logo" android:layout_width="104.0dp" android:layout_height="104.0dp" android:src="@drawable/brand" android:scaleType="centerCrop" android:contentDescription="@string/app_name" android:clipToOutline="true" />
+        <TextView android:textSize="34.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:text="Fitana" android:includeFontPadding="false" android:fontFamily="@font/montserrat_extrabold" android:letterSpacing="0.18" />
+        <TextView android:textSize="12.0sp" android:textColor="#eae7d3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="F I T A N A" android:includeFontPadding="false" android:fontFamily="@font/montserrat_semibold" android:letterSpacing="0.42" />
+        <TextView android:textSize="12.5sp" android:textColor="#eae7d3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="کالری‌شمار هوشمند تغذیه" android:fontFamily="@font/vazirmatn_medium" />
+        <LinearLayout android:background="@drawable/bg_splash_bar" android:layout_width="120.0dp" android:layout_height="5.0dp" android:layout_marginTop="34.0dp">
+            <View android:id="@id/splashBar" android:background="@drawable/bg_fill_white" android:layout_width="0.0dp" android:layout_height="match_parent" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#f6f1e4</color>
+    <color name="brand">#55663e</color>
+    <color name="brand2">#728552</color>
+    <color name="brandDeep">#3a4829</color>
+    <color name="card">#fffdf7</color>
+    <color name="coralBg">#efe9d8</color>
+    <color name="coralLine">#ded5bd</color>
+    <color name="coralSoft">#e4dcc6</color>
+    <color name="dark1">#222b1b</color>
+    <color name="dark2">#2e3924</color>
+    <color name="fieldBg">#faf7ee</color>
+    <color name="gold">#c49a3d</color>
+    <color name="ic_launcher_background">#f6f1e4</color>
+    <color name="ink">#222b1b</color>
+    <color name="line">#e4dcc6</color>
+    <color name="muted">#6e7360</color>
+    <color name="mutedSoft">#9aa08c</color>
+    <color name="teal">#6e8b5a</color>
+    <color name="tealBg">#e5ebd9</color>
+    <color name="white">#ffffff</color>
+</resources>

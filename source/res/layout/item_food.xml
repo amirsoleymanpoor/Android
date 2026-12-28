@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/foodIcon" android:background="@drawable/food_rice" android:layout_width="42.0dp" android:layout_height="42.0dp" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="12.0dp">
+        <TextView android:id="@id/foodName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="برنج" style="@style/T.Name" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/muted" android:id="@id/foodSub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="۶۵ گرم" android:fontFamily="@font/vazirmatn_regular" />
+        <TextView android:textSize="9.0sp" android:textColor="@color/teal" android:id="@id/foodConf" android:background="@drawable/bg_pill_teal" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="۹۲٪ اطمینان" android:fontFamily="@font/vazirmatn_bold" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="14.0sp" android:textColor="@color/ink" android:id="@id/foodKcal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="۲۵۴" android:fontFamily="@font/vazirmatn_extrabold" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+            <TextView android:textSize="16.0sp" android:textColor="@color/ink" android:gravity="center" android:id="@id/btnMinus" android:background="@drawable/bg_step" android:layout_width="26.0dp" android:layout_height="26.0dp" android:text="−" android:fontFamily="@font/vazirmatn_bold" />
+            <TextView android:textSize="11.5sp" android:textColor="@color/ink" android:gravity="center" android:id="@id/txtG" android:layout_width="38.0dp" android:layout_height="wrap_content" android:text="۶۵" android:fontFamily="@font/vazirmatn_bold" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/ink" android:gravity="center" android:id="@id/btnPlus" android:background="@drawable/bg_step" android:layout_width="26.0dp" android:layout_height="26.0dp" android:text="+" android:fontFamily="@font/vazirmatn_bold" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
